@@ -1,6 +1,6 @@
 # Multi-stage build for the Gemeten Stad server. Build context is the repo root
 # (see deploy/compose/compose.yaml) so the module and all packages are visible.
-FROM golang:1.26 AS build
+FROM golang:1.27 AS build
 WORKDIR /src
 
 # Cache module downloads separately from the source.
