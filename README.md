@@ -1,3 +1,7 @@
+> **Archived:** POC clean up
+>
+> This repository is archived and no longer maintained. It is kept for reference only.
+
 # Gemeten Stad
 
 De Gemeten Stad audits Amsterdam government interventions — starting with the tree
